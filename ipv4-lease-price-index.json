@@ -1,0 +1,451 @@
+{
+  "schemaVersion": 1,
+  "dataset": "LARUS IPv4 base-lease prices by block, term and month",
+  "description": "Base-lease prices LARUS quotes for IPv4 address blocks per month, before Continuity, read from the live LARUS price source; recorded months are first-party observations.",
+  "updatedAt": "2026-12-08",
+  "currency": "USD",
+  "location": "US",
+  "source": "https://larus.net/ipv4/api/price/continuity-quote",
+  "live": [
+    {
+      "cidr": 24,
+      "blocks": 1,
+      "addresses": 256,
+      "termMonths": 1,
+      "unitPriceUsd": "0.40",
+      "monthlyTotalUsd": "102.40"
+    },
+    {
+      "cidr": 24,
+      "blocks": 1,
+      "addresses": 256,
+      "termMonths": 12,
+      "unitPriceUsd": "0.38",
+      "monthlyTotalUsd": "97.28"
+    },
+    {
+      "cidr": 24,
+      "blocks": 1,
+      "addresses": 256,
+      "termMonths": 36,
+      "unitPriceUsd": "0.37",
+      "monthlyTotalUsd": "94.72"
+    },
+    {
+      "cidr": 24,
+      "blocks": 1,
+      "addresses": 256,
+      "termMonths": 60,
+      "unitPriceUsd": "0.36",
+      "monthlyTotalUsd": "92.16"
+    },
+    {
+      "cidr": 23,
+      "blocks": 2,
+      "addresses": 512,
+      "termMonths": 1,
+      "unitPriceUsd": "0.40",
+      "monthlyTotalUsd": "204.80"
+    },
+    {
+      "cidr": 23,
+      "blocks": 2,
+      "addresses": 512,
+      "termMonths": 12,
+      "unitPriceUsd": "0.38",
+      "monthlyTotalUsd": "194.56"
+    },
+    {
+      "cidr": 23,
+      "blocks": 2,
+      "addresses": 512,
+      "termMonths": 36,
+      "unitPriceUsd": "0.37",
+      "monthlyTotalUsd": "189.44"
+    },
+    {
+      "cidr": 23,
+      "blocks": 2,
+      "addresses": 512,
+      "termMonths": 60,
+      "unitPriceUsd": "0.36",
+      "monthlyTotalUsd": "184.32"
+    },
+    {
+      "cidr": 22,
+      "blocks": 4,
+      "addresses": 1024,
+      "termMonths": 1,
+      "unitPriceUsd": "0.40",
+      "monthlyTotalUsd": "409.60"
+    },
+    {
+      "cidr": 22,
+      "blocks": 4,
+      "addresses": 1024,
+      "termMonths": 12,
+      "unitPriceUsd": "0.37",
+      "monthlyTotalUsd": "378.88"
+    },
+    {
+      "cidr": 22,
+      "blocks": 4,
+      "addresses": 1024,
+      "termMonths": 36,
+      "unitPriceUsd": "0.36",
+      "monthlyTotalUsd": "368.64"
+    },
+    {
+      "cidr": 22,
+      "blocks": 4,
+      "addresses": 1024,
+      "termMonths": 60,
+      "unitPriceUsd": "0.35",
+      "monthlyTotalUsd": "358.40"
+    },
+    {
+      "cidr": 21,
+      "blocks": 8,
+      "addresses": 2048,
+      "termMonths": 1,
+      "unitPriceUsd": "0.40",
+      "monthlyTotalUsd": "819.20"
+    },
+    {
+      "cidr": 21,
+      "blocks": 8,
+      "addresses": 2048,
+      "termMonths": 12,
+      "unitPriceUsd": "0.35",
+      "monthlyTotalUsd": "716.80"
+    },
+    {
+      "cidr": 21,
+      "blocks": 8,
+      "addresses": 2048,
+      "termMonths": 36,
+      "unitPriceUsd": "0.33",
+      "monthlyTotalUsd": "675.84"
+    },
+    {
+      "cidr": 21,
+      "blocks": 8,
+      "addresses": 2048,
+      "termMonths": 60,
+      "unitPriceUsd": "0.33",
+      "monthlyTotalUsd": "675.84"
+    },
+    {
+      "cidr": 20,
+      "blocks": 16,
+      "addresses": 4096,
+      "termMonths": 1,
+      "unitPriceUsd": "0.40",
+      "monthlyTotalUsd": "1638.40"
+    },
+    {
+      "cidr": 20,
+      "blocks": 16,
+      "addresses": 4096,
+      "termMonths": 12,
+      "unitPriceUsd": "0.31",
+      "monthlyTotalUsd": "1269.76"
+    },
+    {
+      "cidr": 20,
+      "blocks": 16,
+      "addresses": 4096,
+      "termMonths": 36,
+      "unitPriceUsd": "0.30",
+      "monthlyTotalUsd": "1228.80"
+    },
+    {
+      "cidr": 20,
+      "blocks": 16,
+      "addresses": 4096,
+      "termMonths": 60,
+      "unitPriceUsd": "0.30",
+      "monthlyTotalUsd": "1228.80"
+    },
+    {
+      "cidr": 19,
+      "blocks": 32,
+      "addresses": 8192,
+      "termMonths": 1,
+      "unitPriceUsd": "0.35",
+      "monthlyTotalUsd": "2867.20"
+    },
+    {
+      "cidr": 19,
+      "blocks": 32,
+      "addresses": 8192,
+      "termMonths": 12,
+      "unitPriceUsd": "0.30",
+      "monthlyTotalUsd": "2457.60"
+    },
+    {
+      "cidr": 19,
+      "blocks": 32,
+      "addresses": 8192,
+      "termMonths": 36,
+      "unitPriceUsd": "0.30",
+      "monthlyTotalUsd": "2457.60"
+    },
+    {
+      "cidr": 19,
+      "blocks": 32,
+      "addresses": 8192,
+      "termMonths": 60,
+      "unitPriceUsd": "0.30",
+      "monthlyTotalUsd": "2457.60"
+    },
+    {
+      "cidr": 18,
+      "blocks": 64,
+      "addresses": 16384,
+      "termMonths": 1,
+      "unitPriceUsd": "0.34",
+      "monthlyTotalUsd": "5570.56"
+    },
+    {
+      "cidr": 18,
+      "blocks": 64,
+      "addresses": 16384,
+      "termMonths": 12,
+      "unitPriceUsd": "0.30",
+      "monthlyTotalUsd": "4915.20"
+    },
+    {
+      "cidr": 18,
+      "blocks": 64,
+      "addresses": 16384,
+      "termMonths": 36,
+      "unitPriceUsd": "0.30",
+      "monthlyTotalUsd": "4915.20"
+    },
+    {
+      "cidr": 18,
+      "blocks": 64,
+      "addresses": 16384,
+      "termMonths": 60,
+      "unitPriceUsd": "0.30",
+      "monthlyTotalUsd": "4915.20"
+    },
+    {
+      "cidr": 17,
+      "blocks": 128,
+      "addresses": 32768,
+      "termMonths": 1,
+      "unitPriceUsd": "0.33",
+      "monthlyTotalUsd": "10813.44"
+    },
+    {
+      "cidr": 17,
+      "blocks": 128,
+      "addresses": 32768,
+      "termMonths": 12,
+      "unitPriceUsd": "0.30",
+      "monthlyTotalUsd": "9830.40"
+    },
+    {
+      "cidr": 17,
+      "blocks": 128,
+      "addresses": 32768,
+      "termMonths": 36,
+      "unitPriceUsd": "0.30",
+      "monthlyTotalUsd": "9830.40"
+    },
+    {
+      "cidr": 17,
+      "blocks": 128,
+      "addresses": 32768,
+      "termMonths": 60,
+      "unitPriceUsd": "0.30",
+      "monthlyTotalUsd": "9830.40"
+    },
+    {
+      "cidr": 16,
+      "blocks": 256,
+      "addresses": 65536,
+      "termMonths": 1,
+      "unitPriceUsd": "0.32",
+      "monthlyTotalUsd": "20971.52"
+    },
+    {
+      "cidr": 16,
+      "blocks": 256,
+      "addresses": 65536,
+      "termMonths": 12,
+      "unitPriceUsd": "0.30",
+      "monthlyTotalUsd": "19660.80"
+    },
+    {
+      "cidr": 16,
+      "blocks": 256,
+      "addresses": 65536,
+      "termMonths": 36,
+      "unitPriceUsd": "0.30",
+      "monthlyTotalUsd": "19660.80"
+    },
+    {
+      "cidr": 16,
+      "blocks": 256,
+      "addresses": 65536,
+      "termMonths": 60,
+      "unitPriceUsd": "0.30",
+      "monthlyTotalUsd": "19660.80"
+    }
+  ],
+  "recorded": [
+    {
+      "asOf": "2026-09",
+      "cidr": 24,
+      "blocks": 1,
+      "addresses": 256,
+      "termMonths": 1,
+      "unitPriceUsd": "0.40",
+      "monthlyTotalUsd": "102.40",
+      "source": "docs/website-optimization/scope11-price-source-correction-2026-09-12.md (commit ac768a06f9da3406927c8b2a8223ba2f22771e69, 2026-09-12): the ERP Continuity quote returned USD 102.40 for one /24, one month."
+    },
+    {
+      "asOf": "2026-11",
+      "cidr": 24,
+      "blocks": 1,
+      "addresses": 256,
+      "termMonths": 12,
+      "unitPriceUsd": "0.38",
+      "monthlyTotalUsd": "97.28",
+      "source": "Production price read 2026-11-22: /ipv4/api/price/continuity-quote?num=1&months=12&location=US returned USD 0.38 per address and USD 97.28 a month for one /24."
+    },
+    {
+      "asOf": "2026-11",
+      "cidr": 24,
+      "blocks": 1,
+      "addresses": 256,
+      "termMonths": 1,
+      "unitPriceUsd": "0.40",
+      "monthlyTotalUsd": "102.40",
+      "source": "docs/website-optimization/ui-ipv4-price-history-2026-11-22.md (read 2026-11-22T07:03Z; commit ee02b0b93a9c77bfd604671e4d9ef014ad2a9235, 2026-11-24): the production pricing page's base /24 at USD 102.40 a month, USD 0.40 per IP per month."
+    },
+    {
+      "asOf": "2026-11",
+      "cidr": 22,
+      "blocks": 4,
+      "addresses": 1024,
+      "termMonths": 12,
+      "unitPriceUsd": "0.37",
+      "monthlyTotalUsd": "378.88",
+      "source": "Production price read 2026-11-22: /ipv4/api/price/continuity-quote?num=4&months=12&location=US returned USD 0.37 per address and USD 378.88 a month for one /22."
+    },
+    {
+      "asOf": "2026-11",
+      "cidr": 22,
+      "blocks": 4,
+      "addresses": 1024,
+      "termMonths": 1,
+      "unitPriceUsd": "0.40",
+      "monthlyTotalUsd": "409.60",
+      "source": "config/lease-or-buy-ipv4.json (read 2026-11-23T15:00:31Z; prices introduced by a9cd896dfee40efc53168dcb794c8677ea08ef53, read time recorded by 009623aba8d6087a23a708b11408ec766f294fd8, 2026-11-23): CAPACITY_ONLY continuity quote USD 0.40 per address and USD 409.60 a month for four /24 blocks (/22)."
+    },
+    {
+      "asOf": "2026-11",
+      "cidr": 19,
+      "blocks": 32,
+      "addresses": 8192,
+      "termMonths": 1,
+      "unitPriceUsd": "0.35",
+      "monthlyTotalUsd": "2867.20",
+      "source": "config/lease-or-buy-ipv4.json (read 2026-11-23T15:00:31Z; prices introduced by a9cd896dfee40efc53168dcb794c8677ea08ef53, read time recorded by 009623aba8d6087a23a708b11408ec766f294fd8, 2026-11-23): CAPACITY_ONLY continuity quote USD 0.35 per address and USD 2,867.20 a month for 32 /24 blocks (/19)."
+    },
+    {
+      "asOf": "2026-11",
+      "cidr": 16,
+      "blocks": 256,
+      "addresses": 65536,
+      "termMonths": 1,
+      "unitPriceUsd": "0.32",
+      "monthlyTotalUsd": "20971.52",
+      "source": "config/lease-or-buy-ipv4.json (read 2026-11-23T15:00:31Z; prices introduced by a9cd896dfee40efc53168dcb794c8677ea08ef53, read time recorded by 009623aba8d6087a23a708b11408ec766f294fd8, 2026-11-23): CAPACITY_ONLY continuity quote USD 0.32 per address and USD 20,971.52 a month for 256 /24 blocks (/16)."
+    },
+    {
+      "asOf": "2026-11",
+      "cidr": 16,
+      "blocks": 256,
+      "addresses": 65536,
+      "termMonths": 12,
+      "unitPriceUsd": "0.30",
+      "monthlyTotalUsd": "19660.80",
+      "source": "config/lease-or-buy-ipv4.json (read 2026-11-23T15:00:33Z; prices introduced by a9cd896dfee40efc53168dcb794c8677ea08ef53, read time recorded by 009623aba8d6087a23a708b11408ec766f294fd8, 2026-11-23): CAPACITY_ONLY 12-month continuity quote USD 0.30 per address and USD 19,660.80 a month for 256 /24 blocks (/16)."
+    },
+    {
+      "asOf": "2026-12",
+      "cidr": 24,
+      "blocks": 1,
+      "addresses": 256,
+      "termMonths": 1,
+      "unitPriceUsd": "0.40",
+      "monthlyTotalUsd": "102.40",
+      "source": "Production price read 2026-12-02T03:17:06Z: /ipv4/api/price/continuity-quote?num=1&months=1&location=US returned USD 0.40 per address and USD 102.40 a month for one /24."
+    },
+    {
+      "asOf": "2026-12",
+      "cidr": 24,
+      "blocks": 1,
+      "addresses": 256,
+      "termMonths": 12,
+      "unitPriceUsd": "0.38",
+      "monthlyTotalUsd": "97.28",
+      "source": "Production price read 2026-12-02T03:17:09Z: /ipv4/api/price/continuity-quote?num=1&months=12&location=US returned USD 0.38 per address and USD 97.28 a month for one /24."
+    },
+    {
+      "asOf": "2026-12",
+      "cidr": 22,
+      "blocks": 4,
+      "addresses": 1024,
+      "termMonths": 1,
+      "unitPriceUsd": "0.40",
+      "monthlyTotalUsd": "409.60",
+      "source": "Production price read 2026-12-02T03:17:11Z: /ipv4/api/price/continuity-quote?num=4&months=1&location=US returned USD 0.40 per address and USD 409.60 a month for four /24 blocks (/22)."
+    },
+    {
+      "asOf": "2026-12",
+      "cidr": 22,
+      "blocks": 4,
+      "addresses": 1024,
+      "termMonths": 12,
+      "unitPriceUsd": "0.37",
+      "monthlyTotalUsd": "378.88",
+      "source": "Production price read 2026-12-02T03:17:14Z: /ipv4/api/price/continuity-quote?num=4&months=12&location=US returned USD 0.37 per address and USD 378.88 a month for four /24 blocks (/22)."
+    },
+    {
+      "asOf": "2026-12",
+      "cidr": 19,
+      "blocks": 32,
+      "addresses": 8192,
+      "termMonths": 1,
+      "unitPriceUsd": "0.35",
+      "monthlyTotalUsd": "2867.20",
+      "source": "Production price read 2026-12-02T03:17:16Z: /ipv4/api/price/continuity-quote?num=32&months=1&location=US returned USD 0.35 per address and USD 2,867.20 a month for 32 /24 blocks (/19)."
+    },
+    {
+      "asOf": "2026-12",
+      "cidr": 16,
+      "blocks": 256,
+      "addresses": 65536,
+      "termMonths": 1,
+      "unitPriceUsd": "0.32",
+      "monthlyTotalUsd": "20971.52",
+      "source": "Production price read 2026-12-02T03:17:19Z: /ipv4/api/price/continuity-quote?num=256&months=1&location=US returned USD 0.32 per address and USD 20,971.52 a month for 256 /24 blocks (/16)."
+    },
+    {
+      "asOf": "2026-12",
+      "cidr": 16,
+      "blocks": 256,
+      "addresses": 65536,
+      "termMonths": 12,
+      "unitPriceUsd": "0.30",
+      "monthlyTotalUsd": "19660.80",
+      "source": "Production price read 2026-12-02T03:17:22Z: /ipv4/api/price/continuity-quote?num=256&months=12&location=US returned USD 0.30 per address and USD 19,660.80 a month for 256 /24 blocks (/16)."
+    }
+  ]
+}

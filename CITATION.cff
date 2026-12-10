@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "LARUS IPv4 lease price index"
+type: dataset
+authors:
+  - name: "LARUS Limited"
+    website: "https://larus.net/"
+url: "https://larus.net/blog/what-a-month-of-ipv4-leasing-costs/"
+repository-code: "https://github.com/LARUS-Limited/ipv4-lease-price-index"
+abstract: "Base-lease prices LARUS quotes for IPv4 address blocks per month, before Continuity, by block size and term, with the recorded months as first-party observations. CSV and JSON, refreshed every month."
+keywords:
+  - IPv4
+  - IPv4 leasing
+  - IP addresses
+  - pricing
+  - dataset
+license: CC-BY-4.0
+date-released: "2026-12-10"
