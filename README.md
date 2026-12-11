@@ -15,6 +15,8 @@ The data and this description are published under the Creative Commons Attributi
 
 Cite as: LARUS Limited, *LARUS IPv4 lease price index*, <https://github.com/LARUS-Limited/ipv4-lease-price-index> (the month you read it). `CITATION.cff` carries the same reference for citation tools.
 
+Related data: [IPv4 transfer statistics](https://github.com/LARUS-Limited/ipv4-transfer-statistics) · [IPv4 remaining statistics](https://github.com/LARUS-Limited/ipv4-remaining-statistics)
+
 ## LARUS
 
 IPv4 Leasing with Guaranteed Renewal. Your business runs on its IPs. Lease them from the first-party operator whose court-recognized rights foundation, direct operations and Continuity Critical keep them renewing with you. Lease IPv4 You’ll Never Lose.
