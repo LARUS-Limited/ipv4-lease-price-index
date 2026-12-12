@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "dataset": "LARUS IPv4 base-lease prices by block, term and month",
   "description": "Base-lease prices LARUS quotes for IPv4 address blocks per month, before Continuity, read from the live LARUS price source; recorded months are first-party observations.",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "currency": "USD",
   "location": "US",
   "source": "https://larus.net/ipv4/api/price/continuity-quote",
